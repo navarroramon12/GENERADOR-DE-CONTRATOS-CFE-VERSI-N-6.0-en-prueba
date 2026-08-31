@@ -1,0 +1,18 @@
+{
+    "name": "ramon/poyecto-contratos",
+    "autoload": {
+        "psr-4": {
+            "Ramon\\PoyectoContratos\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "elerror01-dev",
+            "email": "elerror01@gmail.com"
+        }
+    ],
+    "require": {
+        "phpoffice/phpword": "^1.1",
+        "phpmailer/phpmailer": "^7.1"
+    }
+}
